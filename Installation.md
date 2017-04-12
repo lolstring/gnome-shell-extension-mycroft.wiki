@@ -26,7 +26,8 @@ You can install this extension using the following ways
 gnome-shell-extension-tool --enable-extension=mycroft@rahul.io
 ```
 
-# After Installation and enabling the extension - Please setup the extension by clicking the setting button in the top bar or from tweak-tool extension setting
+# After Installation and enabling the extension -
+### Please setup the extension by clicking the settings button in the top bar of the extension or from gnome-tweak-tool - > Extension -> Mycroft Assitant -> Settings Button
 
 ## Install Mycroft-core (Skip if installed)
 
