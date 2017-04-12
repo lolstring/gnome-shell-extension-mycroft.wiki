@@ -12,6 +12,7 @@ You can install this extension using the following ways
  - Go to Extension Tab 
  - Click the button that says "None" next to "Get More Extensions" at the bottom of the extension list.
  - Choose the **ZIP** file previously downloaded. 
+ - Enable the extension in the extension list.
 
 ### Option 2
  - Download the **ZIP** file from **dist** folder.
@@ -24,6 +25,19 @@ You can install this extension using the following ways
 ```sh
 gnome-shell-extension-tool --enable-extension=mycroft@rahul.io
 ```
+
+# After Installation and enabling the extension - Please setup the extension by clicking the setting button in the top bar or from tweak-tool extension setting
+
+## Install Mycroft-core (Skip if installed)
+
+* By choosing Installation type as not Installed.
+* You can click the Install Button and follow along the instructions
+* After install. Please Set the Mycroft-core location
+
+## Setup Mycroft-core Location
+
+* Choose the directory Mycroft-core is installed. Click **Select Folder** in the Folder Choose Dialog to confirm.
+
 
 # Installation For Dev Environment.
 
