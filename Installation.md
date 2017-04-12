@@ -53,7 +53,7 @@ Since I use Gulp for almost anything to do with JS. It wasn't such a bad idea to
 * dconf 
 
 ```sh
-git clone git://github.com/lolstring/mycroft-gnome.git
+git clone git://github.com/lolstring/gnome-shell-extension.git
 cd mycroft-gnome
 npm run install-extension
 ```
